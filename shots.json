@@ -1,0 +1,6 @@
+[
+  { "name": "01-cover.jpg", "query": "?auto=cover" },
+  { "name": "02-planting.jpg", "query": "?auto=planting" },
+  { "name": "03-harvest.jpg", "query": "?auto=harvest" },
+  { "name": "04-market.jpg", "query": "?auto=market" }
+]
